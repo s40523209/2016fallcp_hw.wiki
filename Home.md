@@ -34,6 +34,8 @@ Welcome to the 2016fallcp_hw wiki!
 
 #<a href="https://github.com/s40523209/2016fallcp_hw/wiki/W17">W17
 
+#<a href="https://github.com/s40523209/2016fallcp_hw/wiki/W18">W18
+
 <input type="button" value="我是按鈕">
 
 <input type="button" value="W1" onclick="location.href='https://github.com/s40523209/2016fallcp_hw/wiki/W1'">
